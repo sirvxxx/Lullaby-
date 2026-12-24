@@ -1,3 +1,16 @@
+# Lullaby
+
+A Minecraft music-player mod with floating in-world lyrics — my fork/derivative of [Dango Music](https://github.com/Sorihiko/DangoMusic) by Sorihiko (GPL-3.0), extended with features I built for my own players:
+
+- **YouTube as a music source** (no login) via NewPipeExtractor + Opus/WebM decoding, with cleaned-up title matching and LRCLIB/NetEase/QQ/Kugou lyric lookup
+- **Low-end mode** for FPS: disables Deep Glow and throttles the liquid-glass background capture
+- **Queue, shuffle & prefetch**: enqueue without interrupting playback, play-random, background prefetch of the next track
+- **Playlist import from links** (YouTube & Spotify)
+
+Original project and upstream README below. Full notes on my changes: [YOUTUBE-PATCH.md](YOUTUBE-PATCH.md). Licensed under GPL-3.0, same as upstream.
+
+---
+
 <p align="center"><img src="docs/logo.png" alt="Dango Music" width="220"></p>
 
 <h1 align="center">Dango Music</h1>
@@ -5,10 +18,7 @@
 <p align="center"><em>A Minecraft mod that brings NetEase Cloud Music, QQ Music and Kugou into the game: liquid-glass player, 3D in-world lyrics, song card HUD, Dynamic Island and Listen Together.</em></p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Sorihiko/DangoMusic?style=for-the-badge&label=license&labelColor=555555&color=FF5C8A" alt="License"></a>
-  <a href="https://github.com/Sorihiko/DangoMusic/stargazers"><img src="https://img.shields.io/github/stars/Sorihiko/DangoMusic?style=for-the-badge&label=stars&labelColor=555555&color=FF5C8A" alt="Stars"></a>
-  <a href="https://github.com/Sorihiko/DangoMusic/releases"><img src="https://img.shields.io/github/v/release/Sorihiko/DangoMusic?style=for-the-badge&label=dango&labelColor=555555&color=FF5C8A" alt="Version"></a>
-</p>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Sorihiko/DangoMusic?style=for-the-badge&label=license&labelColor=555555&color=FF5C8A" alt="License"></a></p>
 
 在 Minecraft 里听网易云音乐 / QQ 音乐 / 酷狗的 mod：液态玻璃播放器、漂浮在世界里的 3D 歌词、Song card、灵动岛，还能和朋友一起听歌。
 
